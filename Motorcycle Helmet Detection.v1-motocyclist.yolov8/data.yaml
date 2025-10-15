@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 4
+names: ['full-faced', 'half-faced', 'invalid', 'no helmet']
+
+roboflow:
+  workspace: prajjawal-cg6zu
+  project: motorcycle-helmet-detection-rvcix
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/prajjawal-cg6zu/motorcycle-helmet-detection-rvcix/dataset/1
